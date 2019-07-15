@@ -23,9 +23,10 @@ ___
 
 **tools**
 
+* [gdb(peda)](./gdb)
 * [objdump](./objdump)
 * [radare2](./radare2)
 * [checksec](./checksec)
-* [ropgagdet](./ropgagdet)
-* [tool](./tool)
+* [ropgadget](./ropgadget)
+* [tools](./tools)
 
