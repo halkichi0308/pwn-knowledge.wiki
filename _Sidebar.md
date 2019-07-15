@@ -4,27 +4,27 @@ ___
 
 **knowledge**
 
-* [registor](./asm/registor.md)
-* [section](./asm/section.md)
+* [registor](./registor.md)
+* [section](./section.md)
 
 ___
 
 **c-lang**
 
-* [c-lang](./c-lang/c-lang.md)
+* [c-lang](./c-lang.md)
 
 ___
 
 **skill**
 
-* [skill](./skill/skill.md)
+* [skill](./skill.md)
 
 ___
 
 **tools**
 
-* [objdump](./tools/objdump.md)
-* [radare2](./tools/radare2.md)
-* [checksec](./tools/checksec.md)
-* [ropgagdet](./tools/ropgagdet.md)
+* [objdump](./objdump.md)
+* [radare2](./radare2.md)
+* [checksec](./checksec.md)
+* [ropgagdet](./ropgagdet.md)
 
