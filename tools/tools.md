@@ -5,7 +5,7 @@
 ``strace`` システムコールをトレースする。
 
 実行アドレスなどがわかる
-```
+``` bash
 $strace -i ./bof2
 [b7fd6d09] execve("./bof2", ["./bof2"],
 [b7ff12c7] brk(NULL) 

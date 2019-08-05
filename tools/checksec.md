@@ -1,6 +1,6 @@
-### checksec.sh ###
+## checksec.sh ##
 
-* checksecの使い方
+* checksecでの調べ方
 
 ``` bash
 cd ~/Download/
@@ -11,7 +11,7 @@ $cp checksec.sh-1.6/checksec $HOME/bin/checksec.sh
 <br>
 
 
-* gdbの使い方
+* gdbでの調べ方
 
 ``` bash
 $gdb -q

@@ -4,7 +4,7 @@
 
 `objdump -M intel -S <binary>`
 
-```
+``` objdump
 $objdump -M intel -S write4
 ~~~
 0000000000400746 <main>:
@@ -17,7 +17,7 @@ $objdump -M intel -S write4
 * バイナリの中に入っている == 文字列で場所を見たい時
 
 `objdump -M intel -s <binary>`
-```
+``` objdump
 objdump -d -j .rodata write4 
 Contents of section .data:
  601050 00000000 00000000 00000000 00000000  ................
@@ -28,5 +28,10 @@ Contents of section .comment:
  0010 2e302d36 7562756e 7475317e 31362e30  .0-6ubuntu1~16.0
  0020 342e3429 20352e34 2e302032 30313630  4.4) 5.4.0 20160
  0030 36303900                             609. 
+```
+↓↓↓
+``` gdb
+gdb-peda$ x 601060
+601060:	/bin/cat flag.txt
 ```
 

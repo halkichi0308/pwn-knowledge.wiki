@@ -55,7 +55,7 @@ $ objdump -M intel -s <file>
 * セクションがW/R可能か調べる  
     FLAGSにWがついているセクションは書き込み可能
 
-```
+``` readelf
 $ readelf -S <file>
 Section Headers:
 [Nr] Name              Type             Address           Offset
