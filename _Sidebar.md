@@ -3,10 +3,9 @@ Here is _Sidebar
 ___
 
 **knowledge**
-
+* [general](./general)
 * [registor](./registor)
 * [section](./section)
-
 ___
 
 **c-lang**
